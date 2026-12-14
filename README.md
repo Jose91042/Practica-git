@@ -19,6 +19,10 @@ Página web personal creada en 1º DAW para practicar Git y GitHub.
 
 &#x20;
 
+<<<<<<< HEAD
 \*\*Jose Moreno Heredia\*\* - IES Oretania (Linares) 
 
+=======
+\*\*Jose Moreno Heredia\*\* - IES Oretania (Linares) Curso 2026/2027.
+>>>>>>> febaa6e58a197bd678e18e5666637925b2aed525
 
