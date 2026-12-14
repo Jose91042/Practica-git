@@ -11,6 +11,7 @@ Página web personal creada en 1º DAW para practicar Git y GitHub.
 &#x20;
 
 \- `index.html`: página principal
+\- `estilos.css`: hoja de estilos.
 
 &#x20;
 
